@@ -1,2 +1,2 @@
 print("Let's start Git..")
-print("Git Introduction..")
+print("Git Introduction")
